@@ -23,3 +23,5 @@ nav [aria-current=page]{color:var(--water);font-weight:700}
 textarea{font:inherit;width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px;font-size:16px}
 .tri{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center}.tri b{display:block;font-size:19px}
 button.link{display:block;width:100%;text-align:start;background:var(--card);border-radius:14px;padding:14px;margin-bottom:12px;border:0}
+label.check{display:flex;align-items:center;gap:8px}label.check input{display:inline;width:auto;margin:0}
+.seg button.s{flex:1 0 30%}button.wide{width:100%;margin-top:8px}input[type=date]{min-width:0}
